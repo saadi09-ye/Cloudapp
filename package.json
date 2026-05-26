@@ -1,0 +1,14 @@
+{
+  "name": "cloudapp",
+  "version": "1.0.0",
+  "description": "Node.js app containerized with Docker, deployed on Kubernetes via Minikube on AWS EC2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
